@@ -35,12 +35,18 @@ Arduino UNO R4 WiFi, piezo, 1 MΩ and 10 kΩ resistors, 2 diodes, breadboard, ju
 3. Set `port` in `drum_sound.py` to your Arduino's port.
 4. Close Serial Monitor, then run `python3 drum_sound.py`.
 
-## Next
-- Design the circuit in KiCad
-- Add more pads
-
 ## Schematic
 ![Schematic](schematic.png)
+
+## PCB
+Two-layer board designed in KiCad, with a ground plane on the back. Passes design rule checks. Not ordered yet.
+
+![PCB layout](pcb_layout.png)
+![3D view](pcb_3d.png)
+
+## Next
+- Order and solder the PCB
+- Add more pads
 
 ## Photos
 ![Wiring](wiring.jpg)
