@@ -25,5 +25,7 @@ Tapping the piezo creates a voltage, which the Arduino reads on pin A0. If the r
 ## Photos
 ![Wiring](drum-pad/wiring.jpg)
 ![Signal from one tap](drum-pad/tap_plot.png)
-https://github.com/user-attachments/assets/fdd54c8e-f0e5-46cd-812b-1b58a1a3a9e8
+
+## Demo
+https://github.com/user-attachments/assets/fdd54c8e-f0e5-46cd-812b-1b58a1a3a9e8 
 
