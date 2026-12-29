@@ -39,6 +39,9 @@ Arduino UNO R4 WiFi, piezo, 1 MΩ and 10 kΩ resistors, 2 diodes, breadboard, ju
 - Design the circuit in KiCad
 - Add more pads
 
+## Schematic
+![Schematic](schematic.png)
+
 ## Photos
 ![Wiring](wiring.jpg)
 ![Signal from one tap](tap_plot.png)
